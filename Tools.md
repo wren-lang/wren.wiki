@@ -7,6 +7,7 @@ If you want Wren syntax highlighting in your editor, look no further:
 - [Emacs](https://github.com/v2e4lisp/wren-mode.el)
 - [Sublime Text](https://github.com/munificent/wren-sublime)
 - [Vim](https://github.com/lluchs/vim-wren)
+- [Visual Studio Code](https://github.com/Rohansi/language-wren)
 
 ## Tools and Utilities
 
