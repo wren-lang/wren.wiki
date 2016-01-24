@@ -1,4 +1,4 @@
-Our module ecosystem is small, but growing!
+The ecosystem of third-party modules is small, but growing!
 
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-helpers](https://github.com/minirop/wren-helpers) - Data structures & helper functions written in Wren
