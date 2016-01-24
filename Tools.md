@@ -1,0 +1,18 @@
+A language these days needs a surprisingly large amount of utilities, syntax highlighters, etc. to be useful. We've got a ways to go, but we're getting there.
+
+## Editor integrations
+
+If you want Wren syntax highlighting in your editor, look no further:
+
+- [Emacs](https://github.com/v2e4lisp/wren-mode.el)
+- [Sublime Text](https://github.com/munificent/wren-sublime)
+- [Vim](https://github.com/lluchs/vim-wren)
+
+## Tools and Utilities
+
+Things that make life easier:
+
+- [The Wren Nest](http://ppvk.github.io/wren-nest/) – Run and share Wren in your
+  browser.
+
+Want to add something to this list? Go for it!
