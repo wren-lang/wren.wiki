@@ -15,5 +15,6 @@ Things that make life easier:
 
 - [The Wren Nest](http://ppvk.github.io/wren-nest/) – Run and share Wren in your
   browser.
+- [Dockerised Wren](https://hub.docker.com/r/ajpaulson/wren/) - Run Wren from Docker.
 
 Want to add something to this list? Go for it!
