@@ -6,6 +6,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |:------:|:----:|:-----:|
 |C#      |[Banane9](https://github.com/Banane9)|[IronWren](https://github.com/Banane9/IronWren)|
 |D       |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
+|Go      |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
 |JS      |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
 |Rust    |[tilpner](https://github.com/tilpner)|[wren-sys](https://github.com/tilpner/wren-sys)|
 |Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[pwoolcoc/wren-sys](https://github.com/pwoolcoc/wren-sys)|
