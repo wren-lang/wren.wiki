@@ -5,6 +5,7 @@ A language these days needs a surprisingly large amount of utilities, syntax hig
 If you want Wren syntax highlighting in your editor, look no further:
 
 - [Emacs](https://github.com/v2e4lisp/wren-mode.el)
+- [Notepad++](https://github.com/Banane9/notepadplusplus-wren)
 - [Sublime Text](https://github.com/munificent/wren-sublime)
 - [Vim](https://github.com/lluchs/vim-wren)
 - [Visual Studio Code](https://github.com/Rohansi/language-wren)
