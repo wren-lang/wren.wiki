@@ -8,7 +8,9 @@ If you want Wren syntax highlighting in your editor, look no further:
 - [Notepad++](https://github.com/Banane9/notepadplusplus-wren)
 - [Sublime Text](https://github.com/munificent/wren-sublime)
 - [Vim](https://github.com/lluchs/vim-wren)
-- [Visual Studio Code](https://github.com/Rohansi/language-wren)
+- Visual Studio Code
+  - [Rohansi](https://github.com/Rohansi/language-wren)
+  - [Nelarius](https://github.com/Nelarius/vscode-wren)
 
 ## Tools and Utilities
 
