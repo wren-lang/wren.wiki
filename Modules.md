@@ -8,5 +8,6 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-test](https://github.com/gsmaverick/wren-test) - A testing framework
 * [wren-vector3d](https://github.com/EvanHahn/wren-vector3d) - 3D vectors
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
+* [Recto](https://github.com/BrianOtto/Recto) - A String Manipulation Library
 
 Have a Wren module you want to share? Feel free to add it!
