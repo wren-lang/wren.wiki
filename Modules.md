@@ -9,6 +9,6 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-vector3d](https://github.com/EvanHahn/wren-vector3d) - 3D vectors
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
 * [Recto](https://github.com/BrianOtto/Recto) - A String Manipulation Library
-* [wren-beak] (https://github.com/seanohue/wren-beak) A functional list manipulation library
+* [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
 
 Have a Wren module you want to share? Feel free to add it!
