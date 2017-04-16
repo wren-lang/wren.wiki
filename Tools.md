@@ -12,6 +12,7 @@ If you want Wren syntax highlighting in your editor, look no further:
 - Visual Studio Code
   - [Rohansi](https://github.com/Rohansi/language-wren)
   - [Nelarius](https://github.com/Nelarius/vscode-wren)
+- [Howl](https://github.com/rokf/howl-wren)
 
 ## Tools and Utilities
 
