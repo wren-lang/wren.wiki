@@ -10,5 +10,6 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
 * [Recto](https://github.com/BrianOtto/Recto) - A String Manipulation Library
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
+* [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
 
 Have a Wren module you want to share? Feel free to add it!
