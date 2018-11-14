@@ -1,11 +1,11 @@
 The ecosystem of third-party modules is small, but growing!
 
-* [Recto](https://github.com/BrianOtto/Recto) - A String Manipulation Library
+* [Recto](https://github.com/BrianOtto/Recto) - A String manipulation library
 * [wren-args](https://github.com/heyitsmeuralex/wren-args) - Simple command-line arguments parser
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
-* [wren-enum](https://github.com/datatypevoid/wren-enum) - Enumerated Types
+* [wren-enum](https://github.com/datatypevoid/wren-enum) - Enumerated types
 * [wren-helpers](https://github.com/minirop/wren-helpers) - Data structures & helper functions
 * [wren-json](https://github.com/brandly/wren-json) - Handling JSON
 * [wren-please](https://github.com/EvanHahn/wren-please) - Assertion library
