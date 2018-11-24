@@ -11,6 +11,7 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-please](https://github.com/EvanHahn/wren-please) - Assertion library
 * [wren-pure](https://github.com/brandly/wren-pure) - Utility library
 * [wren-test](https://github.com/gsmaverick/wren-test) - A testing framework
+* [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 * [wren-vector3d](https://github.com/EvanHahn/wren-vector3d) - 3D vectors
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
 
