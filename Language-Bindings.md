@@ -13,6 +13,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-sys](https://github.com/pwoolcoc/wren-sys)|
 |Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
 |Haxe    |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
+|Nim     |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
 
 
 
