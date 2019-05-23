@@ -9,6 +9,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |D       |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
 |Go      |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
 |JS      |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
+|JS      |[kettek](https://github.com/kettek)|[WrenJS+](https://github.com/kettek/wrenjs-plus)|
 |Rust    |[tilpner](https://github.com/tilpner)|[wren-sys](https://github.com/tilpner/wren-sys)|
 |Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-sys](https://github.com/pwoolcoc/wren-sys)|
 |Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
