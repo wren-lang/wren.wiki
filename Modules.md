@@ -1,5 +1,6 @@
 The ecosystem of third-party modules is small, but growing!
 
+* [b95](https://github.com/paladin-t/b95) - A Lua to Wren compiler in Wren
 * [Recto](https://github.com/BrianOtto/Recto) - A String manipulation library
 * [wren-args](https://github.com/heyitsmeuralex/wren-args) - Simple command-line arguments parser
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
