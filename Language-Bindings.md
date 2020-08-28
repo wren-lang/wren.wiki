@@ -21,6 +21,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |Nim     |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
 |Nim     |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
 |Java    |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
+|Zig     |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
 
 
 Have anything to add to this? Edit the page!
