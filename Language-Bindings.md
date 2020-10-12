@@ -4,6 +4,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 
 |Language|Author|Project|
 |:------:|:----:|:-----:|
+|C#      |[chances](https://github.com/chances)|[wren-sharp](https://github.com/chances/wren-sharp)|
 |C#      |[Banane9](https://github.com/Banane9)|[IronWren](https://github.com/Banane9/IronWren)|
 |C++     |[nelarius](https://github.com/Nelarius)|[Wren++](https://github.com/Nelarius/wrenpp)|
 |D       |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
