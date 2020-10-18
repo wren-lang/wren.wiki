@@ -4,6 +4,7 @@ The ecosystem of third-party modules is small, but growing!
 * [Recto](https://github.com/BrianOtto/Recto) - A String manipulation library
 * [optional](https://github.com/ajermakovics/optional) - Optional (Maybe) type
 * [wren-args](https://github.com/heyitsmeuralex/wren-args) - Simple command-line arguments parser
+* [wren-assert](https://github.com/robloach/wren-assert) - Assertion library for unit testing
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
