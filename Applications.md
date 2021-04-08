@@ -4,3 +4,4 @@ Have you created an app that embeds Wren as a scripting language? If so, we'd lo
 * [TIC-80](https://tic.computer) - a fantasy computer for making, playing and sharing tiny games
 * [DOME](https://domeengine.com) - a cross-platform framework for making games
 * [Chercán](https://github.com/ninjascl/chercan) - A simple static site generator using Wren
+* [wren-web](https://github.com/nailuj29gaming/wren-web) - A (very basic as of right now) web framework for wren
