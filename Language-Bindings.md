@@ -1,29 +1,30 @@
 Wren is designed to be embedded in other applications and languages. To that end, bindings for a few other languages are out there:
 
 
+|Language|wren version*|Author|Project|
+|:------:|:-----:|:----:|:-----:|
+|C       |0.4.0  |[wren-lang](https://github.com/wren_lang)|[wren](https://github.com/wren_lang/wren)
+||||
+|C#      |0.2.0  |[chances](https://github.com/chances)|[wren-sharp](https://github.com/chances/wren-sharp)|
+|C#      |0.1.0  |[Banane9](https://github.com/Banane9)|[IronWren](https://github.com/Banane9/IronWren)|
+|C++     |0.2.0  |[nelarius](https://github.com/Nelarius)|[Wren++](https://github.com/Nelarius/wrenpp)|
+|C++17   |0.4.0  |[matusnovak](https://github.com/matusnovak)|[wrenbind17](https://github.com/matusnovak/wrenbind17)|
+|D       |0.1.0  |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
+|Go      |0.2.0  |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
+|Go      |0.4.0  |[CrazyInfin8](https://github.com/CrazyInfin8)|[WrenGo](https://github.com/CrazyInfin8/WrenGo)|
+|JS      |0.3.0  |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
+|JS      |0.1.0  |[kettek](https://github.com/kettek)|[WrenJS+](https://github.com/kettek/wrenjs-plus)|
+|Rust    |0.1.0  |[pwoolcoc](https://github.com/pwoolcoc)|[wren-sys](https://github.com/pwoolcoc/wren-sys)|
+|Rust    |0.1.0  |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
+|Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[(ru)wren-sys](https://github.com/Jengamon/wren-sys)|
+|Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[ruwren](https://github.com/Jengamon/ruwren)|
+|Haxe    |0.1.0  |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
+|Haxe    |0.2.0  |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
+|Nim     |0.1.0  |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
+|Nim     |0.2.0  |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
+|Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
+|Zig     |0.3.0  |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
 
-|Language|Author|Project|
-|:------:|:----:|:-----:|
-|C#      |[chances](https://github.com/chances)|[wren-sharp](https://github.com/chances/wren-sharp)|
-|C#      |[Banane9](https://github.com/Banane9)|[IronWren](https://github.com/Banane9/IronWren)|
-|C++     |[nelarius](https://github.com/Nelarius)|[Wren++](https://github.com/Nelarius/wrenpp)|
-|C++17   |[matusnovak](https://github.com/matusnovak)|[wrenbind17](https://github.com/matusnovak/wrenbind17)|
-|D       |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
-|Go      |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
-|Go      |[CrazyInfin8](https://github.com/CrazyInfin8)|[WrenGo](https://github.com/CrazyInfin8/WrenGo)|
-|JS      |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
-|JS      |[kettek](https://github.com/kettek)|[WrenJS+](https://github.com/kettek/wrenjs-plus)|
-|Rust    |[tilpner](https://github.com/tilpner)|[wren-sys](https://github.com/tilpner/wren-sys)|
-|Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-sys](https://github.com/pwoolcoc/wren-sys)|
-|Rust    |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
-|Rust    |[Jengamon](https://github.com/Jengamon)|[(ru)wren-sys](https://github.com/Jengamon/wren-sys)|
-|Rust    |[Jengamon](https://github.com/Jengamon)|[ruwren](https://github.com/Jengamon/ruwren)|
-|Haxe    |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
-|Haxe    |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
-|Nim     |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
-|Nim     |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
-|Java    |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
-|Zig     |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
-
+*supported versions are based on readme's or last commit date. version pass done on 2021-04-16
 
 Have anything to add to this? Edit the page!
