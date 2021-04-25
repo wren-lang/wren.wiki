@@ -23,6 +23,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |Nim     |0.1.0  |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
 |Nim     |0.2.0  |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
 |Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
+|Vala    |0.4.0  |[cxw42](https://github.com/cxw42)|[wren-vala](https://github.com/cxw42/wren-vala)|
 |Zig     |0.3.0  |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
 
 *supported versions are based on readme's or last commit date. version pass done on 2021-04-16
