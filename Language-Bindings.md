@@ -12,17 +12,17 @@ Wren is designed to be embedded in other applications and languages. To that end
 |D       |0.1.0  |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
 |Go      |0.2.0  |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
 |Go      |0.4.0  |[CrazyInfin8](https://github.com/CrazyInfin8)|[WrenGo](https://github.com/CrazyInfin8/WrenGo)|
+|Haxe    |0.1.0  |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
+|Haxe    |0.2.0  |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
+|Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
 |JS      |0.3.0  |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
 |JS      |0.1.0  |[kettek](https://github.com/kettek)|[WrenJS+](https://github.com/kettek/wrenjs-plus)|
+|Nim     |0.1.0  |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
+|Nim     |0.2.0  |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
 |Rust    |0.1.0  |[pwoolcoc](https://github.com/pwoolcoc)|[wren-sys](https://github.com/pwoolcoc/wren-sys)|
 |Rust    |0.1.0  |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
 |Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[(ru)wren-sys](https://github.com/Jengamon/wren-sys)|
 |Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[ruwren](https://github.com/Jengamon/ruwren)|
-|Haxe    |0.1.0  |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
-|Haxe    |0.2.0  |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
-|Nim     |0.1.0  |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
-|Nim     |0.2.0  |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
-|Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
 |Vala    |0.4.0  |[cxw42](https://github.com/cxw42)|[wren-vala](https://github.com/cxw42/wren-vala)|
 |Zig     |0.3.0  |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
 
