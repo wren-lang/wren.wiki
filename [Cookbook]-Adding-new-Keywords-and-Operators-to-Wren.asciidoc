@@ -10,3 +10,14 @@ Creating a token for it in the lexer:
 . Create an operator callback for it in https://github.com/wren-lang/wren/blob/4d1d0d972efffd072f6a7baa5c37f312258c3955/src/vm/wren_compiler.c#L2602-L2678 that emits bytecode for <first_expr> <second_expr> <custom bytecode>. 
 . To define new bytecode tweak https://github.com/wren-lang/wren/blob/main/src/vm/wren_opcodes.h and https://github.com/wren-lang/wren/blob/main/src/vm/wren_vm.c.
 
+## Examples
+
+- https://github.com/wren-lang/wren/pull/953
+- https://github.com/wren-lang/wren/pull/952
+- https://github.com/wren-lang/wren/pull/944
+- https://github.com/wren-lang/wren/pull/985
+- https://github.com/wren-lang/wren/pull/986
+- https://github.com/wren-lang/wren/pull/948
+- https://github.com/wren-lang/wren/pull/946
+- https://github.com/wren-lang/wren/pull/877
+
