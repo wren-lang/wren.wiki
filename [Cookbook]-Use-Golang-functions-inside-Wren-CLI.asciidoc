@@ -1,0 +1,53 @@
+https://github.com/wren-lang/wren-cli[Wren CLI] is the official project for a small command line application that embeds _Wren_. Serves as an example implementation.
+
+In this simple exercise we will export a go function and use it inside the _CLI_ as a new class.
+
+The function will be a simple _Http_ server that returns a message if we go to http://localhost:8080[localhost:8080]
+
+image:https://user-images.githubusercontent.com/292738/116343900-5c08d780-a7b3-11eb-85d8-ec9f88597934.png[]
+
+## Golang
+
+Our go code is really simple. 
+Based on https://golangr.com/golang-http-server/
+
+```go
+package main
+
+import "C"
+
+import (
+	"io"
+	"log"
+	"net/http"
+)
+
+//export Http
+func Http() {
+	// Set routing rules
+	http.HandleFunc("/", Tmp)
+
+	//Use the default DefaultServeMux.
+	err := http.ListenAndServe(":8080", nil)
+	if err != nil {
+			log.Fatal(err)
+	}
+}
+
+func Tmp(w http.ResponseWriter, r *http.Request) {
+	io.WriteString(w, "Calling Go functions from Wren in static libs")
+}
+
+func main() {}
+```
+
+The main requirements for our go code are:
+
+- `import "C"` : Imports the `cgo` runtime
+- `//export Http` : Tells the compiler to export a function named `Http`
+- `func main() {}`: Is required to export the lib.
+
+Now lets create a new directory and files inside the _cli_ project.
+
+
+ 
