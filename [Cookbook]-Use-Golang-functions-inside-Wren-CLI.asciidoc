@@ -114,8 +114,10 @@ class Http {
 
 *server.wren.inc*
 ```c
-// This file can be auto generated too! using python3 util/wren_to_c_string.py src/module/server.wren.inc src/module/server.wren
+// This file can be auto generated too! using 
+// python3 util/wren_to_c_string.py src/module/server.wren.inc src/module/server.wren
 // the convention is <filename>ModuleSource
+
 static const char* serverModuleSource =
 "class Http {\n"
 "  foreign static serve()\n"
@@ -167,6 +169,52 @@ extern void httpServer(WrenVM* vm);
   END_MODULE
 ```
 
+Finally we have to include the new paths in the _Makefile_ so the libs and objects are included in the compilation.
+
+Go to `projects/make.mac/wren_cli.make`
+
+image:https://user-images.githubusercontent.com/292738/116347424-3206e380-a7ba-11eb-8694-01beae4b4f23.png[]
+
+```makefile
+# Near line 30 prepend -I../../src/go
+INCLUDES += -I../../src/go -I../../src/cli
+```
+
+```makefile
+# Near line 34
+LIBS += -L../../src/go -lhttp -framework CoreFoundation -framework Security
+# Note that we use -lhttp to refer to libhttp.a
+# also we include the required frameworks from MacOS that Go http module needs to work
+```
+
+```makefile
+# Near line 160
+OBJECTS += $(OBJDIR)/wren_value.o
+OBJECTS += $(OBJDIR)/wren_vm.o
+
+OBJECTS += $(OBJDIR)/server.o
+# We include the generated object
+```
+
+```makefile
+# Near line 382
+$(OBJDIR)/timer1.o: ../../src/module/timer.c
+	@echo $(notdir $<)
+	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
+
+$(OBJDIR)/server.o: ../../src/module/server.c
+	@echo $(notdir $<)
+	$(SILENT) $(CC) $(ALL_CFLAGS) $(FORCE_INCLUDE) -o "$@" -MF "$(@:%.o=%.d)" -c "$<"
+
+# We include the server.c source file for the object.
+```
+
+Now we are almost ready. Just go to the `make.mac` directory and execute `make` command.
+
+image:https://user-images.githubusercontent.com/292738/116348291-d63d5a00-a7bb-11eb-968d-334f37c04c3f.png[]
+
+If all went well you will have a shiny `wren_cli` binary inside `bin/`.
+And if you execute the _REPL_ you can use the new module and go to http://localhost:8080[localhost:8080] for testing it
 
 ```sh
 bin/wren_cli
@@ -175,3 +223,55 @@ bin/wren_cli
 > import "server" for Http
 > Http.serve()
 ```
+
+```js
+import "server" for Http
+Http.serve()
+```
+
+### Considerations
+
+- The generated static library contains lots of functions, even if you just exported one. So it will add weight to the _wren_cli_. In this case up to 5Mb more.
+- You can automate generating `wren.inc` files with `python3 util/wren_to_c_string.py src/module/server.wren.inc src/module/server.wren`
+- You can automate generating `projects/make.mac/wren_cli.make` files by using https://premake.github.io/[Premake].
+- The same procedure can be followed by other languages like https://www.rust-lang.org/[Rust] and bring all its power to _Wren_.
+
+### Using Premake
+
+The minimum version required is: 
+
+- `premake5 (Premake Build Script Generator) 5.0.0-alpha14`
+
+Configure `projects/premake/premake5.lua`
+
+```lua
+-- near line 58
+includedirs {
+    "../../src/cli",
+    "../../src/module",
+    "../../src/go",
+  }
+```
+
+```lua
+-- near line 118
+  filter "system:macosx"
+    systemversion "10.12"
+    links { "http", "/Library/Frameworks/CoreFoundation.framework", "/Library/Frameworks/Security.framework" }
+    linkoptions {"-L../../src/go"}
+```
+
+And then execute
+`python3 utils/generate_projects.py`
+
+### Conclusion
+
+_Wren_ is wonderful and it's _CLI_ is ease to hack and extend. If you need _Wren_ to have industry level extensions you can rely 
+on _Go_ or _Rust_ extensive libraries and create something wonderful.
+
+https://github.com/NinjasCL-archive/wren-cli/tree/golang[If you need a complete project you can go here]
+
+
+
+
+
