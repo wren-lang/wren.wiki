@@ -1,5 +1,7 @@
 https://github.com/wren-lang/wren-cli[Wren CLI] is the official project for a small command line application that embeds _Wren_. Serves as an example implementation.
 
+If you want to use the exact version of this tutorial. https://github.com/wren-lang/wren-cli/commit/8229047c3b9d33509cd8849316a8758229683782[See this commit].
+
 In this simple exercise we will export a go function and use it inside the _CLI_ as a new class.
 
 The function will be a simple _Http_ server that returns a message if we go to http://localhost:8080[localhost:8080]
@@ -7,6 +9,7 @@ The function will be a simple _Http_ server that returns a message if we go to h
 image:https://user-images.githubusercontent.com/292738/116343900-5c08d780-a7b3-11eb-85d8-ec9f88597934.png[]
 
 ## Golang
+If you need to install go you can https://golang.org/dl/[download it from here]. (_go version go1.16.3 darwin/amd64_)
 
 Our go code is really simple. 
 Based on https://golangr.com/golang-http-server/
@@ -47,7 +50,128 @@ The main requirements for our go code are:
 - `//export Http` : Tells the compiler to export a function named `Http`
 - `func main() {}`: Is required to export the lib.
 
-Now lets create a new directory and files inside the _cli_ project.
+If you need more examples https://github.com/vladimirvivien/go-cshared-examples[you can look here].
+
+Now lets create a new directory and files inside the _cli_ project:
+
+image:https://user-images.githubusercontent.com/292738/116344740-cb32fb80-a7b4-11eb-9b63-fff5d9f4bf3e.png[]
+
+Create a new directory named `go` inside `src` and inside create two files `http.go` and `Makefile`.
+
+Fill `http.go` with the code above. Then `Makefile` with:
+
+```makefile
+.PHONY: build
+b build:
+	go build -buildmode=c-archive -o libhttp.a http.go
+```
+
+Now if we go to the `src/go` directory and run `make build` we will have two new files `libhttp.a` and `libhttp.h`.
+
+image:https://user-images.githubusercontent.com/292738/116345764-cbcc9180-a7b6-11eb-853c-5ea2fe715a58.png[]
+
+Explendid!
+
+Now we have to configure our `C` code files and add a new _Wren_ class.
+
+Go to `src/module` and create `server.h`, `server.c`, `server.wren` and `server.wren.inc`
+
+image:https://user-images.githubusercontent.com/292738/116346053-6e851000-a7b7-11eb-8407-78b86f269bad.png[]
+
+*server.h*
+```c
+#ifndef server_h
+#define server_h
+
+#include "wren.h"
+
+void httpServer(WrenVM* vm);
+
+#endif
+```
+
+*server.c*
+```c
+#include "wren.h"
+
+// We import our generated h file from go
+#include "libhttp.h"
+
+// And create a simple wrapper to Bind the exported function to the Wren VM
+void httpServer(WrenVM* vm) {
+  Http();
+}
+```
+
+*server.wren*
+```js
+
+class Http {
+// foreign is used to tell Wren this will be implemented in C
+    foreign static serve()
+}
+```
+
+*server.wren.inc*
+```c
+// This file can be auto generated too! using python3 util/wren_to_c_string.py src/module/server.wren.inc src/module/server.wren
+// the convention is <filename>ModuleSource
+static const char* serverModuleSource =
+"class Http {\n"
+"  foreign static serve()\n"
+"}\n"
+"\n";
+```
+
+Ok let's modify our `src/cli/modules.c` file to include our new class.
+
+```c
+// near line 4
+#include "modules.h"
+
+#include "io.wren.inc"
+#include "os.wren.inc"
+#include "repl.wren.inc"
+#include "scheduler.wren.inc"
+#include "timer.wren.inc"
+
+// We add our generated server.wren.inc file
+#include "server.wren.inc"
+```
+
+```c
+// near line 51
+extern void stdoutFlush(WrenVM* vm);
+extern void schedulerCaptureMethods(WrenVM* vm);
+extern void timerStartTimer(WrenVM* vm);
+
+// Add our new function as a extern (this will tell the compiler that this function
+// is implemented elsewhere (in our server.c file)
+extern void httpServer(WrenVM* vm);
+```
+```c
+  // near line 180
+  MODULE(timer)
+    CLASS(Timer)
+      STATIC_METHOD("startTimer_(_,_)", timerStartTimer)
+    END_CLASS
+  END_MODULE
+
+  // We add our module mapping
+  // import "server" for Http
+  // Http.serve()
+  MODULE(server)
+    CLASS(Http)
+      STATIC_METHOD("serve()", httpServer)
+    END_CLASS
+  END_MODULE
+```
 
 
- 
+```sh
+bin/wren_cli
+\\/"-
+ \_/   wren v0.4.0
+> import "server" for Http
+> Http.serve()
+```
