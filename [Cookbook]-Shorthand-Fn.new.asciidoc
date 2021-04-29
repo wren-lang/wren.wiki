@@ -1,0 +1,17 @@
+https://discord.com/channels/484796661751873554/484796759437213716/834604393198256158[Ruby] shows how can create a shorthand version of `Fn.new` using methods inside classes. 
+
+
+```js
+class Obj {
+    fn(f) { f }
+}
+
+class Example is Obj {
+    construct new() {
+        var ok = fn {|test| System.print(test) }
+        ok.call("hello")
+    }
+}
+
+Example.new() // expect: hello
+```
