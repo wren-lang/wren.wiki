@@ -1,4 +1,4 @@
-A small script from https://discord.com/channels/484796661751873554/484796759437213716/837241195288592434[Ruby] that walks up supertype till it's `Object`.
+A small script from https://discord.com/channels/484796661751873554/484796759437213716/837241195288592434[Ruby] that walks up supertype till it's `Object`. Useful for validating inheritance.
 
 ```js
 class Test {}
