@@ -6,3 +6,4 @@ Have you created a small Wren script or wrote a tutorial using Wren? If so, we'd
 * [Adding new Operators and Keywords to Wren](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Adding-new-Keywords-and-Operators-to-Wren) - How to extend Wren to your needs
 * [Supertype Walker](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-A-Supertype-Walker) - Validates if a Class inherits from a specific parent.
 * [Shorter Fn.new](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Shorthand-Fn.new) - A way of using `Fn.new` with a single keyword.
+* [Trim String Indent](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Trim-String-Indent) - How you can trim indent from normal Strings.
