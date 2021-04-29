@@ -1,0 +1,16 @@
+A small script from https://discord.com/channels/484796661751873554/484796759437213716/837241195288592434[Ruby] that walks up supertype till it's `Object`.
+
+```js
+class Test {}
+class Other is Test {}
+class Third is Other {}
+
+var found = false
+var parent = Third.supertype
+while(parent != Object) {
+ System.print("check %(parent)")
+ if(parent == Test) found = true
+ parent = parent.supertype 
+}
+System.print("found Test? %(found)")
+```
