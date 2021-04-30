@@ -16,6 +16,7 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-pure](https://github.com/brandly/wren-pure) - Utility library
 * [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package.
 * [wren-test](https://github.com/gsmaverick/wren-test) - A testing framework
+* [wren-testie](https://github.com/joshgoebel/wren-testie) Simple and beautiful testing framework for Wren
 * [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation.
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 * [wren-vector](https://github.com/FreddieRidell/wren-vector) - 2D, 3D & 4D vector with various operators.
