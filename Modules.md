@@ -6,6 +6,7 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-args](https://github.com/heyitsmeuralex/wren-args) - Simple command-line arguments parser
 * [wren-assert](https://github.com/robloach/wren-assert) - Assertion library for unit testing
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
+* [wren-benchie](https://github.com/joshgoebel/wren-benchie) - Simple and easy benchmarking for Wren
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
 * [wren-enum](https://github.com/datatypevoid/wren-enum) - Enumerated types
