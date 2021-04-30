@@ -23,5 +23,6 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
 * [wren-warbler](https://github.com/seanohue/wren-warbler) - Mini unit testing module.
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
+* [domepunk-unit](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren) - Another testing utility. Tailored for DOME.
 
 Have a Wren module you want to share? Feel free to add it!
