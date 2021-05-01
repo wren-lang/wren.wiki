@@ -22,27 +22,24 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
 * [wren-enum](https://github.com/datatypevoid/wren-enum) - Enumerated types
 * [wren-helpers](https://github.com/minirop/wren-helpers) - Data structures & helper functions
+* [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation.
+
 
 ### Parsing
 
 * [wren-json](https://github.com/brandly/wren-json) - Handling JSON
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 
-### Utility
+### Utilities
 
 * [b95](https://github.com/paladin-t/b95) - A Lua to Wren compiler in Wren
 * [wren-args](https://github.com/heyitsmeuralex/wren-args) - Simple command-line arguments parser
 * [wren-async-task](https://github.com/joshgoebel/wren-async-task) - Async run/wait functions 
 * [wren-benchie](https://github.com/joshgoebel/wren-benchie) - Simple and easy benchmarking for Wren
+* [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-pure](https://github.com/brandly/wren-pure) - Utility library
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
-
-
-### Other
-
-* [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
 * [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package.
-* [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation.
 
 Have a Wren module you want to share? Feel free to add it!
