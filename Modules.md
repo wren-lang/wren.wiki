@@ -11,7 +11,7 @@ The ecosystem of third-party modules is small, but growing!
 
 ### Graphics / Math
 
-* [wren-vector](https://github.com/FreddieRidell/wren-vector) - 2D, 3D & 4D vector with various operators.
+* [wren-vector](https://github.com/FreddieRidell/wren-vector) - 2D, 3D & 4D vector with various operators
 * [wren-vector3d](https://github.com/EvanHahn/wren-vector3d) - 3D vectors
 * [wren-complex](https://github.com/sethebner/wren-complex) - Complex numbers
 
@@ -22,7 +22,7 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
 * [wren-enum](https://github.com/datatypevoid/wren-enum) - Enumerated types
 * [wren-helpers](https://github.com/minirop/wren-helpers) - Data structures & helper functions
-* [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation.
+* [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation
 
 
 ### Parsing
@@ -37,9 +37,10 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-async-task](https://github.com/joshgoebel/wren-async-task) - Async run/wait functions 
 * [wren-benchie](https://github.com/joshgoebel/wren-benchie) - Simple and easy benchmarking for Wren
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
+* [wren-path](https://github.com/RobLoach/wren-path) - Work with file and directory paths
 * [wren-pure](https://github.com/brandly/wren-pure) - Utility library
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
-* [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package.
+* [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package
 
 Have a Wren module you want to share? Feel free to add it!
