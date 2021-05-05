@@ -7,7 +7,7 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-please](https://github.com/EvanHahn/wren-please) - Assertion library
 * [wren-warbler](https://github.com/seanohue/wren-warbler) - Mini unit testing module.
 * [wren-test](https://github.com/gsmaverick/wren-test) - A testing framework
-* [wren-testie](https://github.com/joshgoebel/wren-testie) Simple and beautiful testing framework for Wren
+* [wren-testie](https://github.com/joshgoebel/wren-testie) Simple, beautiful, and fun testing framework
 
 ### Graphics / Math
 
