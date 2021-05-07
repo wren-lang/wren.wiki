@@ -1,4 +1,5 @@
 The ecosystem of third-party modules is small, but growing!
+Have a Wren module you want to share? Feel free to add it!
 
 ### Testing / Assertions
 
@@ -42,5 +43,3 @@ The ecosystem of third-party modules is small, but growing!
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
 * [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package
-
-Have a Wren module you want to share? Feel free to add it!
