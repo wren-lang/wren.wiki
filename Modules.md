@@ -2,7 +2,7 @@ The ecosystem of third-party modules is small, but growing!
 
 ### Testing / Assertions
 
-* [domepunk-unit](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren) - Another testing utility. Tailored for DOME.
+* [domepunk-unit](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren) - Another testing utility. Tailored for [DOME](http://domeengine.com).
 * [wren-assert](https://github.com/robloach/wren-assert) - Assertion library for unit testing
 * [wren-please](https://github.com/EvanHahn/wren-please) - Assertion library
 * [wren-warbler](https://github.com/seanohue/wren-warbler) - Mini unit testing module.
