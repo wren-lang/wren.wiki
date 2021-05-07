@@ -1,4 +1,4 @@
-The ecosystem of third-party modules is small, but growing!
+The ecosystem of third-party modules is small, but growing!   
 Have a Wren module you want to share? Feel free to add it!
 
 ### Testing / Assertions
