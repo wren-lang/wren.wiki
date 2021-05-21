@@ -1,6 +1,8 @@
 The ecosystem of third-party modules is small, but growing!   
 Have a Wren module you want to share? Feel free to add it!
 
+## Wren Modules
+
 ### Testing / Assertions
 
 * [domepunk-unit](https://github.com/NinjasCL/domepunk/wiki/test.unit.wren) - Another testing utility. Tailored for [DOME](http://domeengine.com).
@@ -43,3 +45,9 @@ Have a Wren module you want to share? Feel free to add it!
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
 * [wrench](https://github.com/maxdeviant/wrench) - Small utilities for Wren
 * [wren-semver](https://github.com/FreddieRidell/wren-semver) - Semantic versioning package
+
+## Compiled Modules
+
+Compiled Wren modules are C/C++ libraries that add to Wren.
+
+- [wren-bind](https://github.com/RobLoach/wren-bind) - Provides a registry to easily bind multiple compiled Wren modules
