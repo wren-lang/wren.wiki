@@ -40,6 +40,7 @@ Have a Wren module you want to share? Feel free to add it!
 * [wren-async-task](https://github.com/joshgoebel/wren-async-task) - Async run/wait functions 
 * [wren-benchie](https://github.com/joshgoebel/wren-benchie) - Simple and easy benchmarking for Wren
 * [wren-colors](https://github.com/gsmaverick/wren-colors) - Print fancy messages to the terminal
+* [wren-package](https://github.com/joshgoebel/wren-package) - Dirt simple dependencies (ie, `package.wren`)
 * [wren-path](https://github.com/RobLoach/wren-path) - Work with file and directory paths
 * [wren-pure](https://github.com/brandly/wren-pure) - Utility library
 * [wren-warble](https://github.com/datatypevoid/wren-warble) - Policy-based logging utility
