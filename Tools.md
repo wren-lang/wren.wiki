@@ -18,14 +18,10 @@ If you want Wren syntax highlighting in your editor, look no further:
 
 Things that make life easier:
 
-- [The Wren Nest](http://ppvk.github.io/wren-nest/) – Run and share Wren in your
-  browser.
+- [The Wren Nest](http://ppvk.github.io/wren-nest/) – Run and share Wren in your browser.
 - [Dockerised Wren](https://hub.docker.com/r/ajpaulson/wren/) - Run Wren from Docker.
-
 - [Try Wren Online](https://tio.run/#wren) – Run 600+ languages online, including Wren
-
 - [Wren Doc](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc) - Document your Wren code with Markdown
-
 - [Wren Bundie](https://github.com/joshgoebel/wren-bundie) - Bundle a large dependency tree into a single `.wren` script
 
 Want to add something to this list? Go for it!
