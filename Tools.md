@@ -26,4 +26,6 @@ Things that make life easier:
 
 - [Wren Doc](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc) - Document your Wren code with Markdown
 
+- [Wren Bundie](https://github.com/joshgoebel/wren-bundie) - Bundle a large dependency tree into a single `.wren` script
+
 Want to add something to this list? Go for it!
