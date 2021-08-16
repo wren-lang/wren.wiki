@@ -1,0 +1,90 @@
+_Interfaces_ are not supported natively, until then a small workaround can be used to validate if a class implements some methods.
+Using https://wren.io/classes.html#attributes[Attributes] we can create a small method to validate an interface.
+
+- https://discord.com/channels/484796661751873554/484796759437213716/876880067823804456[Discord]
+- https://wren.io/try/?code=MYGwhgzhAECSC2AHEBTeKB2AXGBvAUNNBFmFgJbDQBuYI5AJmSgBQD2ARgFYA0052FACcAZmGAoIASmgEiRciOgsAhO278YAYXBQpMufKKcu0ALzQTAOiwBPRCkLyAvk4VLVLAVmFiJMchgAGUCsfVk3eW9fcUlzaABtaNFYiABdSNcjETYhZWS-FH4MYp8U-wNIohy8lnQsAAs2BmLSmIkrMiwhcg4AVx8IK3qmhmkIoyNaPPJ4kearAGsUWysBBhQADwB5ERYAIgOpKvlp6GXbOZRGhYuEgAYrJ-IMyaiPeYYrWhA+lASMH0QCA0lZgGxsGABBAANIrFgXcKGN5EM45PoYFoWMQgCCOFHyGr5HzwVrWLo9fqDYbXUbjZEE-gecgkpYrcwWT5s2yVRmTdGY+LdP4nAkcIQoMCLUWTLKMuUExTKAUMXl86Dg7ACEV85zQFC4ooMgkAMV6wk6HFyWAOAFJ1FwrBgwOgZAw2HEMGwsPwkKh0NhoPaCrEnS6UFIrPauYj9sddTKFS4ThKsH0hCVhfjk0RXE4SGRKBqGihgIsHXwQxUJqcwHkRCULGaOBaMCgAO7G6Cp9MlH6MZgVtrlSTxnOEjA2IS2Fhjog9jPQBtWYRCXIc6CA4FOVx50CQGCwAAKPUDhgAxCpEKesE5r946pIIGAAOYR2R5oiXiBsEYCF8AKKGk4l5cD+GD5r+tL-kBeJ1BAL4GHKIEqOQL5ehKThehgACyZDAA0-4AHLhrOH74HuugwCeyQ1t+UGNDBwFED+f4YIBhrwYh5Eofe2B3jej5QK+EYMgAyrYJBoFYfE2ugwlvmOu74Pg+5QNAADqPRlHRV43gJD7yc+iniZJrKyUJxkRjuFEqRJUnwDJgkIMgaCYDgYIlmWLA0YIQh8MeN76Pg9nmc5fpudgQz9kwPg+TewgBb5YTHKF0kWS5-ruUMBGluWWksolcDJcFaWORlEUBh5MWDgVZRJUFUhAA[Wren Try]
+
+
+```js
+class Implements {
+  static validate(obj, interfaces) {
+    if (!(obj is Class)) {
+      obj = obj.type
+    }
+    if (!(interfaces is List)) {
+      interfaces = [interfaces]
+    }
+    for (interface in interfaces) {
+      for (method in interface.attributes.methods) {
+        var i = method.key.indexOf("(")
+        var key = method.key[0...i]
+        if (method.value[null] && method.value[null].containsKey(key)) {
+          var found = false
+          for (item in obj.attributes.methods) {
+            if (item.key == method.key) {
+              found = true
+              break
+            }
+          }
+          if (found) {
+            continue
+          } else {
+            Fiber.abort("%(obj.name) does not implement %(interface.name).%(method.key)")
+          }
+        }
+      }
+      return true
+    }
+  }
+
+  static check(obj, interfaces) {
+    var fn = Fiber.new{
+      return validate(obj, interfaces)
+    }
+    fn.try()
+    return fn.error == null
+  }
+}
+
+class IPrint {
+  #!print(message)
+  print(message) {}
+  
+  #!print
+  print(){}
+
+  #!somethingElse
+  #!json
+  somethingElse(msg) {}
+  
+  #!ignore
+  nonMatchingName() {}
+}
+
+class Printer {
+  #!somethingElse
+  somethingElse(msg) {}
+
+  #!print(message)
+  print(message){
+    System.print(message)
+  }
+  
+  #!print
+  print(){
+    System.print("Hello")
+  }
+}
+
+class Writer {
+  #!print(message)
+  print(message){
+    System.print(message)
+  }
+}
+
+System.print(Implements.check(Printer, IPrint))
+System.print(Implements.validate(Printer, IPrint))
+System.print(Implements.check(Writer, IPrint))
+System.print(Implements.validate(Writer, IPrint))
+```
