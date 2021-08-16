@@ -9,4 +9,4 @@ Have you created a small Wren script or wrote a tutorial using Wren? If so, we'd
 * [Shorter Fn.new](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Shorthand-Fn.new) - A way of using `Fn.new` with a single keyword.
 * [Trim String Indent](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Trim-String-Indent) - How you can trim indent from normal Strings.
 * [Make Modules Private](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Make-Modules-Private) - How you can restrict access to classes and variables by hiding its module in `resolveModuleFn`.
-* [Interfaces](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Interfaces)
+* [Interfaces](https://github.com/wren-lang/wren/wiki/%5BCookbook%5D-Interfaces) - How to implement an Interface in Wren
