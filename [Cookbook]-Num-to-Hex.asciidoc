@@ -1,0 +1,23 @@
+You can convert a Number to an Hexadecimal representation using this simple snippet.
+
+- https://discord.com/channels/484796661751873554/484796759437213716/878143418969251870[Discord]
+- https://wren.io/try/?code=G4QwTgBAEgogGhAvBA2gIgAxoDQTQRhzwCYi0BmMgFjIFYyA2MgdhwCgJOvu8AOMgJxoI2NCDIAjMgGMyAEzIBTMgDM0AXTZtpAGxABnfRADKAF0gBvThwj7TIUwEtpEABaKAHgAoAdgFcAWwlFMABKCAsbTlBIOzBHHwBzJDw0KIgAd1dHHUVfQODIAEJkDHDInltzBOTkWDgUfyCQiAAyCAwPADF1CABqKvik9M4mwpSxloA+KYgqdIBfdLBFUz8wHzxOgFIvOJrQtM4lpa1jAE87RQCAOgAHIdMvMzAb9298DGIqUNCgA[Wren Try]
+
+```js
+var HEX = ["0", "1", "2", "3", "4", "5", "6", "7",
+           "8", "9" ,"a", "b", "c", "d", "e", "f"]
+
+class Str {  
+  static hex(number) {
+    var string = ""
+    while(number != 0) {
+      string = HEX[number & 0xF] + string
+      number = number >> 4
+    }
+    return "0x%(string)"
+  }
+}
+
+
+System.print(Str.hex(1024))
+```
