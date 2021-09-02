@@ -3,7 +3,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 
 |Language|wren version*|Author|Project|
 |:------:|:-----:|:----:|:-----:|
-|C       |0.4.0  |[wren-lang](https://github.com/wren_lang)|[wren](https://github.com/wren_lang/wren)
+|C       |0.4.0  |[wren-lang](https://github.com/wren-lang)|[wren](https://github.com/wren-lang/wren)
 ||||
 |C#      |0.2.0  |[chances](https://github.com/chances)|[wren-sharp](https://github.com/chances/wren-sharp)|
 |C#      |0.1.0  |[Banane9](https://github.com/Banane9)|[IronWren](https://github.com/Banane9/IronWren)|
