@@ -94,7 +94,7 @@ System.print(Implements.validate(Writer, IPrint))
 Here is an example using the `attributes.methods` property.
 
 ```js
-#protocol
+#!protocol
 class JsonEncodingProtocol {
   
   #!required
