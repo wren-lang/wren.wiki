@@ -134,7 +134,8 @@ class JsonEncodingProtocol {
      return false
     }
     
-    // quick hack
+    // quick hack to get the protocol name
+    // must be changed if multiple protocols are present
     var protocol = Entity.attributes.self.keys.toList[0]
     
     var candidates = []
@@ -148,8 +149,6 @@ class JsonEncodingProtocol {
          }
      }
     }
-    
-    System.print(candidates)
     
     for (method in this.methods["required"]) {
       if (!candidates.contains(method)) {
@@ -167,6 +166,9 @@ class JsonEncodingProtocol {
     return true
   }
 }
+
+// We specify which methods of the protocol
+// we are implementing
 
 #!JsonEncodingProtocol(
   toJson,
