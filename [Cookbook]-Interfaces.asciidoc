@@ -88,3 +88,101 @@ System.print(Implements.validate(Printer, IPrint))
 System.print(Implements.check(Writer, IPrint))
 System.print(Implements.validate(Writer, IPrint))
 ```
+
+## attributes.methods
+
+Here is an example using the `attributes.methods` property.
+
+```js
+#protocol
+class JsonEncodingProtocol {
+  
+  #!required
+  toJson{}
+  
+  #!required
+  toJSON{}
+  
+  static methods {
+    var methods = this.attributes.methods
+    var required = []
+    var optional = []
+    
+    for (method in methods) {
+      for (attributes in method.value) {
+         for (attribute in attributes.value) {
+           if (attribute.key == "required") {
+             required.add(method.key)
+           }
+           
+           if (attribute.key == "optional") {
+             optional.add(method.key)
+           }
+         }
+      }
+    }
+    
+    return {
+      "required": required,
+      "optional": optional
+    }
+  }
+  
+  static implements(Entity) {
+    
+    if (!Entity.attributes) {
+     return false
+    }
+    
+    // quick hack
+    var protocol = Entity.attributes.self.keys.toList[0]
+    
+    var candidates = []
+    
+    for(method in Entity.attributes.self.values) {
+     for (attribute in method.keys) {
+         // We have to check if the entity
+         // implements this protocol
+         if (protocol == this.name) {
+           candidates.add(attribute)
+         }
+     }
+    }
+    
+    System.print(candidates)
+    
+    for (method in this.methods["required"]) {
+      if (!candidates.contains(method)) {
+        // Fiber.abort("required method %(method) not found")
+        return false
+      }
+    }
+    
+    for (method in this.methods["optional"]) {
+      if (!candidates.contains(method)) {
+        // System.print("optional method %(method) not implemented")
+      }
+    }
+    
+    return true
+  }
+}
+
+#!JsonEncodingProtocol(
+  toJson,
+  toJSON)
+class MyObject {
+  construct new(){}
+  
+  // does nothing, just for tell its the protocol implementation
+  #region = JsonEncodingProtocol
+  
+  toJson {"Hello"}
+  toJSON {toJson}
+}
+
+var myobj = MyObject.new()
+
+// Must be true
+System.print(JsonEncodingProtocol.implements(myobj.type))
+```
