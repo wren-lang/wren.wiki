@@ -30,7 +30,7 @@ Have a Wren module you want to share? Feel free to add it!
 
 ### Parsing
 
-* [wren-json](https://github.com/brandly/wren-json) - Handling JSON
+* [wren-json](https://github.com/ruby0x1/wren-json) - Handling JSON
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 
 ### Utilities
