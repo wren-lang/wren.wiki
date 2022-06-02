@@ -32,6 +32,7 @@ Have a Wren module you want to share? Feel free to add it!
 
 * [wren-json](https://github.com/ruby0x1/wren-json) - Handling JSON
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
+* [wren-xsequence](https://github.com/Deijin27/wren-xsequence) - XML parser/writer
 
 ### Utilities
 
