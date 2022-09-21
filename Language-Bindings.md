@@ -24,6 +24,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |Rust    |0.1.0  |[pwoolcoc](https://github.com/pwoolcoc)|[wren-rs](https://github.com/pwoolcoc/wren-rs)|
 |Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[(ru)wren-sys](https://github.com/Jengamon/wren-sys)|
 |Rust    |0.4.0  |[Jengamon](https://github.com/Jengamon)|[ruwren](https://github.com/Jengamon/ruwren)|
+|V       |0.4.0  |[Larpon](https://github.com/Larpon)|[wren](https://github.com/Larpon/wren)|
 |Vala    |0.4.0  |[cxw42](https://github.com/cxw42)|[wren-vala](https://github.com/cxw42/wren-vala)|
 |Zig     |0.3.0  |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
 
