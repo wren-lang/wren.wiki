@@ -23,5 +23,6 @@ Things that make life easier:
 - [Try Wren Online](https://tio.run/#wren) – Run 600+ languages online, including Wren
 - [Wren Doc](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc) - Document your Wren code with Markdown
 - [Wren Bundie](https://github.com/joshgoebel/wren-bundie) - Bundle a large dependency tree into a single `.wren` script
+- [Wrench](https://github.com/jaybaird/wrench) - Simple "compiler" to detect compilation errors while saving from your favorite editor.
 
 Want to add something to this list? Go for it!
