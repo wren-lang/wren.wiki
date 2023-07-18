@@ -13,6 +13,7 @@ If you want Wren syntax highlighting in your editor, look no further:
   - [Rohansi](https://github.com/Rohansi/language-wren)
   - [Nelarius](https://github.com/Nelarius/vscode-wren)
 - [Howl](https://github.com/rokf/howl-wren)
+- [Tree-sitter grammar](https://sr.ht/~jummit/tree-sitter-wren)
 
 ## Tools and Utilities
 
