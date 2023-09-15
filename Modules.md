@@ -27,11 +27,11 @@ Have a Wren module you want to share? Feel free to add it!
 * [wren-helpers](https://github.com/minirop/wren-helpers) - Data structures & helper functions
 * [wren-tempo](https://github.com/FreddieRidell/wren-tempo) An object for DateTime and duration manipulation
 
-
 ### Parsing
 
 * [wren-magpie](https://github.com/chances/wren-magpie) - Parser combinator library
 * [wren-json](https://github.com/ruby0x1/wren-json) - Handling JSON
+* [msgpack-wren](https://github.com/chances/msgpack-wren) - [MessagePack](https://msgpack.org) implementation
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 * [wren-xsequence](https://github.com/Deijin27/wren-xsequence) - XML parser/writer
 
