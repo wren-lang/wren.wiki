@@ -8,4 +8,3 @@ Have you created an app that embeds Wren as a scripting language? If so, we'd lo
 * [Wren Playground](https://github.com/ninjascl/wren-playground) - A simple playground for thinkering with Wren
 * [Wren Bot](https://github.com/NinjasCL/wrenbot) - A simple discord bot that executes Wren code.
 * [OverEngine](https://github.com/OverShifted/OverEngine) - Tiny little game engine
-* [YASS](https://gracen.dev/yass) - a Minecraft clone designed with modularity in mind (currently in infancy)
