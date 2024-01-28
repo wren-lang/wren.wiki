@@ -16,7 +16,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |Haxe    |0.1.0  |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
 |Haxe    |0.2.0  |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
 |Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
-|JS      |0.3.0  |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
+|JS      |0.4.0  |[ppvk](https://github.com/ppvk)|[wrenjs](https://github.com/ppvk/wrenjs)|
 |JS      |0.1.0  |[kettek](https://github.com/kettek)|[WrenJS+](https://github.com/kettek/wrenjs-plus)|
 |Nim     |0.1.0  |[Geotre](https://github.com/geotre)|[nim-wren](https://github.com/geotre/wren)|
 |Nim     |0.2.0  |[lqdev](https://github.com/liquid600pgm)|[euwren](https://github.com/liquid600pgm/euwren)|
