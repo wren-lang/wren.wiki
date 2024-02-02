@@ -20,6 +20,7 @@ Have a Wren module you want to share? Feel free to add it!
 
 ### Data
 
+* [agents](https://github.com/chances/wren-agents) - Agent-based modeling (ABM) framework
 * [optional](https://github.com/ajermakovics/optional) - Optional (Maybe) type
 * [Recto](https://github.com/BrianOtto/Recto) - A String manipulation library
 * [wren-beak](https://github.com/seanohue/wren-beak) - A functional list manipulation library
