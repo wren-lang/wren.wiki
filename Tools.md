@@ -25,5 +25,6 @@ Things that make life easier:
 - [Wren Doc](https://github.com/NinjasCL/domepunk/wiki/tools.wrendoc) - Document your Wren code with Markdown
 - [Wren Bundie](https://github.com/joshgoebel/wren-bundie) - Bundle a large dependency tree into a single `.wren` script
 - [Wrench](https://github.com/jaybaird/wrench) - Simple "compiler" to detect compilation errors while saving from your favorite editor.
+- [wren-module](https://github.com/chances/wren-module) - Project template for new Wren modules
 
 Want to add something to this list? Go for it!
