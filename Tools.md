@@ -6,14 +6,15 @@ If you want Wren syntax highlighting in your editor, look no further:
 
 - [Emacs](https://github.com/v2e4lisp/wren-mode.el)
   - [4d47](https://github.com/4d47/wren-mode.el)
+- [Howl](https://github.com/rokf/howl-wren)
 - [Notepad++](https://github.com/Banane9/notepadplusplus-wren)
+- [Nova](https://extensions.panic.com/extensions/llc.snow/llc.snow.wren)
 - [Sublime Text](https://github.com/munificent/wren-sublime)
+- [Tree Sitter Grammar](https://sr.ht/~jummit/tree-sitter-wren)
 - [Vim](https://github.com/lluchs/vim-wren)
 - Visual Studio Code
   - [Rohansi](https://github.com/Rohansi/language-wren)
   - [Nelarius](https://github.com/Nelarius/vscode-wren)
-- [Howl](https://github.com/rokf/howl-wren)
-- [Tree-sitter grammar](https://sr.ht/~jummit/tree-sitter-wren)
 
 ## Tools and Utilities
 
