@@ -13,6 +13,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |D       |0.1.0  |[nomad-software](https://github.com/nomad-software)|[wrend](https://github.com/nomad-software/wrend)|
 |Go      |0.2.0  |[dradtke](https://github.com/dradtke)|[go-wren](https://github.com/dradtke/go-wren)|
 |Go      |0.4.0  |[CrazyInfin8](https://github.com/CrazyInfin8)|[WrenGo](https://github.com/CrazyInfin8/WrenGo)|
+|Hare    |0.4.0  |[Drew DeVault](https://drewdevault.com)|[hare-wren](https://git.sr.ht/~sircmpwn/hare-wren)|
 |Haxe    |0.1.0  |[RudenkoArts](https://github.com/RudenkoArts)|[linc_wren](https://github.com/RudenkoArts/linc_wren)|
 |Haxe    |0.2.0  |[Damilare Akinlaja](https://github.com/darmie)|[Wrenegade](https://github.com/darmie/wrenegade)|
 |Java    |0.1.0  |[minirop](https://github.com/minirop)|[JavaWren](https://github.com/minirop/JavaWren)|
