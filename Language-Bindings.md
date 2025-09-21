@@ -28,6 +28,7 @@ Wren is designed to be embedded in other applications and languages. To that end
 |V       |0.4.0  |[Larpon](https://github.com/Larpon)|[wren](https://github.com/Larpon/wren)|
 |Vala    |0.4.0  |[cxw42](https://github.com/cxw42)|[wren-vala](https://github.com/cxw42/wren-vala)|
 |Zig     |0.3.0  |[KoljaKube](https://github.com/koljakube)|[Zapata](https://github.com/koljakube/zapata)|
+|Odin    |0.4.0  |[A-Boring-Square](https://github.com/A-Boring-Square)|[wren-odin](https://github.com/A-Boring-Square/wren-odin)|
 
 *supported versions are based on readme's or last commit date. version pass done on 2021-04-16
 
