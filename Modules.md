@@ -36,6 +36,10 @@ Have a Wren module you want to share? Feel free to add it!
 * [wren-toml](https://github.com/datatypevoid/wren-toml) - [TOML](https://github.com/toml-lang/toml) parser
 * [wren-xsequence](https://github.com/Deijin27/wren-xsequence) - XML parser/writer
 
+### Dependency Injection
+
+* [wren-dojo](https://github.com/guan-tends/wren-dojo) - Wren-native DI container featuring runtime-resolved dependency injection with Composition-Root IoC
+
 ### Utilities
 
 * [b95](https://github.com/paladin-t/b95) - A Lua to Wren compiler in Wren
